@@ -1,0 +1,153 @@
+{
+  "rulesets": [
+    [
+      "core",
+      null,
+      "v1",
+      "root-a",
+      [
+        "basic"
+      ]
+    ],
+    [
+      "plus",
+      "core",
+      "v2",
+      "vendor-x",
+      [
+        "basic",
+        "macro"
+      ]
+    ],
+    [
+      "legacy",
+      null,
+      "v1",
+      "vendor-x",
+      [
+        "basic"
+      ]
+    ],
+    [
+      "rescue",
+      null,
+      "v1",
+      "root-b",
+      [
+        "basic"
+      ]
+    ],
+    [
+      "full",
+      null,
+      "v2",
+      "root-b",
+      [
+        "basic",
+        "macro"
+      ]
+    ]
+  ],
+  "compat": {
+    "a": [
+      "v1",
+      "v2"
+    ],
+    "b": [
+      "v1"
+    ]
+  },
+  "packagesOnHand": {
+    "a": [
+      "core",
+      "plus",
+      "legacy",
+      "rescue"
+    ],
+    "b": [
+      "legacy",
+      "rescue"
+    ]
+  },
+  "signals": [
+    [
+      "a",
+      "file-a",
+      "plus",
+      "macro",
+      "hit"
+    ],
+    [
+      "a",
+      "file-b",
+      "plus",
+      "basic",
+      "hit"
+    ],
+    [
+      "b",
+      "file-c",
+      "legacy",
+      "basic",
+      "clear"
+    ]
+  ],
+  "events": [
+    [
+      6,
+      "untrust",
+      "vendor-x"
+    ],
+    [
+      8,
+      "install",
+      "a",
+      "legacy",
+      "ok"
+    ],
+    [
+      10,
+      "install",
+      "b",
+      "rescue",
+      "ok"
+    ],
+    [
+      13,
+      "check",
+      "a",
+      "file-a",
+      "rescue",
+      "macro",
+      "unknown"
+    ],
+    [
+      15,
+      "false-positive",
+      "plus",
+      "basic"
+    ],
+    [
+      20,
+      "arrival",
+      "a",
+      "full"
+    ],
+    [
+      22,
+      "install",
+      "a",
+      "full",
+      "ok"
+    ]
+  ],
+  "trust": [
+    "root-a",
+    "root-b",
+    "vendor-x"
+  ],
+  "recheckSlots": {
+    "a": 1,
+    "b": 1
+  }
+}
