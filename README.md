@@ -10,6 +10,8 @@ rulesets 给包标识、基包、格式、签发方和可用规则列表。compa
 events 按演练分钟给 untrust、false-positive、install 和 check 的观测。unknown 表示没有可信完成信号。
 recheckSlots 为本地同一时间可用的补扫处理数量。untrust 不等于 false-positive。规则目录只含名称与覆盖，不包含任何危险内容。
 
+initialInstall 依次给终端、初始已安装包和回执时刻。check 依次给时间、类别、终端、对象、包、规则和结果。同一对象可有不同规则的独立扫描证据。
+
 ## 本地读取
 
 使用 Node.js 22.23.4，依赖 Node.js 自带模块。

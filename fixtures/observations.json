@@ -90,6 +90,13 @@
       "legacy",
       "basic",
       "clear"
+    ],
+    [
+      "a",
+      "file-b",
+      "plus",
+      "macro",
+      "hit"
     ]
   ],
   "events": [
@@ -139,6 +146,22 @@
       "a",
       "full",
       "ok"
+    ],
+    [
+      23,
+      "check",
+      "a",
+      "file-a",
+      "full",
+      "macro",
+      "clear"
+    ],
+    [
+      24,
+      "install",
+      "a",
+      "plus",
+      "ok"
     ]
   ],
   "trust": [
@@ -149,5 +172,17 @@
   "recheckSlots": {
     "a": 1,
     "b": 1
-  }
+  },
+  "initialInstall": [
+    [
+      "a",
+      "plus",
+      0
+    ],
+    [
+      "b",
+      "legacy",
+      0
+    ]
+  ]
 }
